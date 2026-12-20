@@ -4,3 +4,7 @@ dist/
 .env.example
 *.db
 *.db-journal
+
+# Local session artifacts
+admin-cookies.txt
+*.cookies.txt
